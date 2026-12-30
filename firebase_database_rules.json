@@ -1,0 +1,22 @@
+{
+  "rules": {
+    "Easy Level": {
+      ".read": "auth != null",
+      ".write": false
+    },
+    "Medium Level": {
+      ".read": "auth != null",
+      ".write": false
+    },
+    "Hard Level": {
+      ".read": "auth != null",
+      ".write": false
+    },
+    "Users": {
+      "$uid": {
+        ".read": "auth != null && auth.uid == $uid",
+        ".write": "auth != null && auth.uid == $uid"
+      }
+    }
+  }
+}

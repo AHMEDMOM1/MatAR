@@ -1,0 +1,249 @@
+{
+  "Easy Level": {
+    "level_01": {
+      "Target": "10",
+      "Target Number": "1",
+      "Number1": "1",
+      "Number2": "2",
+      "Number3": "5",
+      "Number4": "45"
+    },
+    "level_02": {
+      "Target": "12",
+      "Target Number": "2",
+      "Number1": "2",
+      "Number2": "4",
+      "Number3": "6",
+      "Number4": "8"
+    },
+    "level_03": {
+      "Target": "15",
+      "Target Number": "3",
+      "Number1": "3",
+      "Number2": "5",
+      "Number3": "2",
+      "Number4": "10"
+    },
+    "level_04": {
+      "Target": "18",
+      "Target Number": "4",
+      "Number1": "2",
+      "Number2": "3",
+      "Number3": "6",
+      "Number4": "9"
+    },
+    "level_05": {
+      "Target": "20",
+      "Target Number": "5",
+      "Number1": "4",
+      "Number2": "5",
+      "Number3": "2",
+      "Number4": "8"
+    },
+    "level_06": {
+      "Target": "24",
+      "Target Number": "6",
+      "Number1": "2",
+      "Number2": "4",
+      "Number3": "6",
+      "Number4": "3"
+    },
+    "level_07": {
+      "Target": "25",
+      "Target Number": "7",
+      "Number1": "1",
+      "Number2": "2",
+      "Number3": "5",
+      "Number4": "45"
+    },
+    "level_08": {
+      "Target": "28",
+      "Target Number": "8",
+      "Number1": "4",
+      "Number2": "7",
+      "Number3": "3",
+      "Number4": "1"
+    },
+    "level_09": {
+      "Target": "30",
+      "Target Number": "9",
+      "Number1": "5",
+      "Number2": "6",
+      "Number3": "2",
+      "Number4": "10"
+    },
+    "level_10": {
+      "Target": "36",
+      "Target Number": "10",
+      "Number1": "3",
+      "Number2": "4",
+      "Number3": "9",
+      "Number4": "6"
+    }
+  },
+  "Medium Level": {
+    "level_11": {
+      "Target": "40",
+      "Target Number": "11",
+      "Number1": "1",
+      "Number2": "2",
+      "Number3": "5",
+      "Number4": "45"
+    },
+    "level_12": {
+      "Target": "42",
+      "Target Number": "12",
+      "Number1": "6",
+      "Number2": "7",
+      "Number3": "2",
+      "Number4": "14"
+    },
+    "level_13": {
+      "Target": "48",
+      "Target Number": "13",
+      "Number1": "6",
+      "Number2": "8",
+      "Number3": "4",
+      "Number4": "12"
+    },
+    "level_14": {
+      "Target": "50",
+      "Target Number": "14",
+      "Number1": "1",
+      "Number2": "2",
+      "Number3": "5",
+      "Number4": "45"
+    },
+    "level_15": {
+      "Target": "53",
+      "Target Number": "15",
+      "Number1": "1",
+      "Number2": "2",
+      "Number3": "5",
+      "Number4": "45"
+    },
+    "level_16": {
+      "Target": "60",
+      "Target Number": "16",
+      "Number1": "5",
+      "Number2": "12",
+      "Number3": "4",
+      "Number4": "3"
+    },
+    "level_17": {
+      "Target": "64",
+      "Target Number": "17",
+      "Number1": "8",
+      "Number2": "4",
+      "Number3": "2",
+      "Number4": "16"
+    },
+    "level_18": {
+      "Target": "72",
+      "Target Number": "18",
+      "Number1": "8",
+      "Number2": "9",
+      "Number3": "3",
+      "Number4": "6"
+    },
+    "level_19": {
+      "Target": "80",
+      "Target Number": "19",
+      "Number1": "4",
+      "Number2": "5",
+      "Number3": "16",
+      "Number4": "2"
+    },
+    "level_20": {
+      "Target": "90",
+      "Target Number": "20",
+      "Number1": "1",
+      "Number2": "2",
+      "Number3": "5",
+      "Number4": "45"
+    }
+  },
+  "Hard Level": {
+    "level_21": {
+      "Target": "96",
+      "Target Number": "21",
+      "Number1": "4",
+      "Number2": "6",
+      "Number3": "8",
+      "Number4": "12"
+    },
+    "level_22": {
+      "Target": "100",
+      "Target Number": "22",
+      "Number1": "2",
+      "Number2": "5",
+      "Number3": "10",
+      "Number4": "20"
+    },
+    "level_23": {
+      "Target": "108",
+      "Target Number": "23",
+      "Number1": "3",
+      "Number2": "4",
+      "Number3": "9",
+      "Number4": "12"
+    },
+    "level_24": {
+      "Target": "120",
+      "Target Number": "24",
+      "Number1": "3",
+      "Number2": "4",
+      "Number3": "5",
+      "Number4": "6"
+    },
+    "level_25": {
+      "Target": "144",
+      "Target Number": "25",
+      "Number1": "2",
+      "Number2": "6",
+      "Number3": "8",
+      "Number4": "12"
+    },
+    "level_26": {
+      "Target": "150",
+      "Target Number": "26",
+      "Number1": "3",
+      "Number2": "5",
+      "Number3": "10",
+      "Number4": "15"
+    },
+    "level_27": {
+      "Target": "180",
+      "Target Number": "27",
+      "Number1": "4",
+      "Number2": "5",
+      "Number3": "9",
+      "Number4": "15"
+    },
+    "level_28": {
+      "Target": "200",
+      "Target Number": "28",
+      "Number1": "4",
+      "Number2": "5",
+      "Number3": "10",
+      "Number4": "25"
+    },
+    "level_29": {
+      "Target": "210",
+      "Target Number": "29",
+      "Number1": "3",
+      "Number2": "5",
+      "Number3": "6",
+      "Number4": "7"
+    },
+    "level_30": {
+      "Target": "240",
+      "Target Number": "30",
+      "Number1": "4",
+      "Number2": "6",
+      "Number3": "8",
+      "Number4": "10"
+    }
+  },
+  "Users": {}
+}
