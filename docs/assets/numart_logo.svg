@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#44B808"/>
+      <stop offset="100%" stop-color="#277300"/>
+    </linearGradient>
+    <linearGradient id="tileLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E6EEF5"/>
+    </linearGradient>
+    <linearGradient id="tileGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4FD00C"/>
+      <stop offset="100%" stop-color="#2F8A00"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#133800" flood-opacity="0.30"/>
+    </filter>
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#000000" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <!-- Rounded App Icon Base -->
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="url(#bg)"/>
+  <rect x="16" y="16" width="480" height="480" rx="108" fill="none" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="4"/>
+
+  <!-- Subtle AR Corner Brackets -->
+  <g stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="6" stroke-linecap="round" fill="none">
+    <path d="M 88 122 L 88 92 L 118 92"/>
+    <path d="M 424 122 L 424 92 L 394 92"/>
+    <path d="M 88 320 L 88 350 L 118 350"/>
+    <path d="M 424 320 L 424 350 L 394 350"/>
+  </g>
+
+  <!-- Floating Geometric Number Tiles -->
+  <g filter="url(#shadow)">
+    <!-- Tile 1 (tilted white) -->
+    <g transform="translate(178 136) rotate(-14)">
+      <rect x="-46" y="-46" width="92" height="92" rx="22" fill="url(#tileLight)"/>
+      <text x="0" y="18" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="800" font-size="52" fill="#1E293B">1</text>
+    </g>
+
+    <!-- Tile 2 (white) -->
+    <g transform="translate(306 132) rotate(8)">
+      <rect x="-42" y="-42" width="84" height="84" rx="20" fill="url(#tileLight)"/>
+      <text x="0" y="16" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="800" font-size="48" fill="#2B8000">2</text>
+    </g>
+
+    <!-- Tile + (translucent pill) -->
+    <g transform="translate(150 250) rotate(-6)">
+      <rect x="-40" y="-40" width="80" height="80" rx="20" fill="url(#tileGreen)" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="3"/>
+      <text x="0" y="18" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="800" font-size="54" fill="#FFFFFF">+</text>
+    </g>
+
+    <!-- Tile 4 (center hero white) -->
+    <g transform="translate(256 248) rotate(3)">
+      <rect x="-46" y="-46" width="92" height="92" rx="22" fill="url(#tileLight)"/>
+      <text x="0" y="18" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="800" font-size="52" fill="#1E293B">4</text>
+    </g>
+
+    <!-- Tile = (accent green) -->
+    <g transform="translate(362 252) rotate(10)">
+      <rect x="-40" y="-40" width="80" height="80" rx="20" fill="url(#tileGreen)" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="3"/>
+      <text x="0" y="16" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="800" font-size="50" fill="#FFFFFF">=</text>
+    </g>
+  </g>
+
+  <!-- AR Sparkles -->
+  <g fill="#FFFFFF" opacity="0.9">
+    <path d="M 386 106 L 390 116 L 400 120 L 390 124 L 386 134 L 382 124 L 372 120 L 382 116 Z"/>
+    <path d="M 116 178 L 119 185 L 126 188 L 119 191 L 116 198 L 113 191 L 106 188 L 113 185 Z" opacity="0.75"/>
+  </g>
+
+  <!-- Wordmark -->
+  <g filter="url(#softGlow)">
+    <text x="256" y="424" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="900" font-size="76" letter-spacing="1" fill="#FFFFFF">
+      Num<tspan fill="#E4FFCE">AR</tspan>t
+    </text>
+    <rect x="252" y="438" width="110" height="7" rx="3.5" fill="#E4FFCE"/>
+  </g>
+</svg>
