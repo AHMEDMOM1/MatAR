@@ -1,7 +1,5 @@
 <div align="center">
   <h1>
-    <img src="docs/assets/numart_logo.svg" width="165" alt="NumARt Logo">
-    <br/>
     NumARt
     <br/>
   </h1>
